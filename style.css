@@ -828,10 +828,6 @@ footer {
         margin-left: 2rem;
     }
     
-    main .container {
-        flex-direction: column;
-    }
-    
     main .container .imgContainer,
     main .container .aboutMe {
         width: 100%;
@@ -875,6 +871,10 @@ footer {
     .navElements li {
         font-size: 1.5rem;
         padding: 0.4rem 0.8rem;
+    }
+    
+    main .container {
+        flex-direction: column;
     }
     
     .achievements {
